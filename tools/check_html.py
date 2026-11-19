@@ -88,8 +88,8 @@ print(f'ÍNDICE DE GRAMÁTICA: filas sin data-clase o con id inexistente: {len(a
 for kind, txt in avisos: print(f'     {kind:22} {txt}')
 
 # 5) vocab.js: la lista maestra del vocabulario (const VOCAB = [ {…}, … ];)
-VALID_LEC = {'L7', 'L8', 'L9', 'práctica', '⚽'}
-VALID_CAT = {'persona', 'verbo', 'objeto', 'estudio', 'lugar', 'evento', 'mundial', 'expresion', 'adjna', 'adji'}
+VALID_LEC = {'L7', 'L8', 'L9', 'L10', 'práctica', '⚽'}
+VALID_CAT = {'persona', 'animal', 'posicion', 'verbo', 'objeto', 'estudio', 'lugar', 'evento', 'mundial', 'expresion', 'adjna', 'adji'}
 import json
 vjs = open(os.path.join(ROOT, 'vocab.js'), encoding='utf-8').read()
 m = re.search(r'const\s+VOCAB\s*=\s*(\[.*\])\s*;?\s*$', vjs, re.S)

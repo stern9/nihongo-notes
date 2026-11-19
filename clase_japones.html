@@ -128,6 +128,16 @@
 
   .destacado { background:linear-gradient(135deg,#f3edf8,#fff); border:2px solid var(--morado); border-radius:16px; padding:18px 22px; margin:22px 0; box-shadow:var(--sombra); }
   .destacado h3 { color:var(--morado); margin-top:0; }
+  /* 🆕 Vocabulario nuevo de una clase: caja aparte, un grupo por diapositiva, en el orden del PDF */
+  .vn-nuevo { background:linear-gradient(135deg,#edf6ef,#fff); border:2px solid var(--verde); border-radius:16px; padding:18px 22px; margin:22px 0; box-shadow:var(--sombra); }
+  .vn-nuevo h3 { color:var(--verde); margin-top:0; }
+  .vn-grupo { font-weight:700; color:#5d5348; margin:18px 0 0; font-size:0.95rem; }
+  .vn-grupo .vn-n { display:inline-block; min-width:1.6em; text-align:center; background:var(--verde); color:#fff; border-radius:999px; font-size:0.8rem; padding:1px 6px; margin-right:4px; }
+  .ilustra.vn-fila { justify-content:flex-start; gap:10px; margin:8px 0 4px; }
+  .ilustra.vn-fila figure { flex:1 1 130px; max-width:185px; }
+  .ilustra.vn-fila img { height:105px; object-fit:contain; }
+  .ilustra.vn-fila figcaption { font-style:normal; font-size:0.85rem; color:#5d5348; }
+  .ilustra.vn-fila figcaption b { color:var(--rojo); font-size:1rem; }
 
   .badge { display:inline-block; background:var(--verde); color:#fff; border-radius:999px; padding:2px 10px; font-size:0.72rem; margin-left:6px; vertical-align:middle;}
   .badge.m { background:var(--morado); } .badge.g { background:#9a8f80; }
@@ -372,7 +382,8 @@
     <div class="nav-group">
       <div class="group-head" onclick="toggleGroup(this)"><span>📚 Lecciones <span class="nav-sub">(Minna no Nihongo)</span></span> <span class="arrow">▾</span></div>
       <div class="group-items">
-        <div class="nav-link" onclick="showPage('p-l9', this)">L9 · Gustos・habilidad・から <i class="rm">kara</i></div>
+        <div class="nav-link" onclick="showPage('p-l10', this)">L10 · Qué hay・dónde está <i class="rm">arimasu・imasu</i></div>
+        <div class="nav-link" onclick="showPage('p-l9', this)"><span class="nav-estado" title="Lección terminada">✅</span>L9 · Gustos・habilidad・から <i class="rm">kara</i></div>
         <div class="nav-link" onclick="showPage('p-l8', this)"><span class="nav-estado" title="Lección terminada">✅</span>L8 · Adjetivos な・い <i class="rm">na・i</i></div>
         <div class="nav-link" onclick="showPage('p-l7', this)"><span class="nav-estado" title="Lección terminada">✅</span>L7 · Dar・recibir・prestar</div>
       </div>
@@ -418,8 +429,9 @@
         <tr><td>⚽ <b>Mundial</b></td><td>Vocabulario y expresiones de la Copa Mundial</td><td>✅ Completa</td></tr>
         <tr><td><b>L8</b></td><td>Adjetivos な e い (とても／あまり, な/い+sustantivo, negativo くない, 〜ですか, どう／どんな)<div class="ro-cell">na · i (totemo / amari, na/i + sustantivo, kunai, ~desu ka, dō / donna)</div></td><td>✅ Completa</td></tr>
         <tr><td><a class="ir-vc" href="#vocab-clave">🎴 <b>Vocab clave</b></a></td><td>Todo el vocabulario nuevo junto (kanji · kana · romaji) para el examen — ahora plegado al final de 🗂️ Vocabulario (filtro ⭐)</td><td>✅ Lista (L7–L8)</td></tr>
-        <tr><td><b>L9</b></td><td>Gustos y habilidad: 〜が すき／きらい／じょうず／へた／にがて, とても／あまり, 〜が すきですか？, どんな〜が すきですか？, 〔verbo〕＋こと, わかる／ある, よく・だいたい・すこし・あまり・ぜんぜん, 〜が あります（たくさん・すこし）, じかん／ようじ／やくそく, 〜が ありますか？, わたしも, どうして〜か？ → 〜から, 〔razón〕から、〔resultado〕 + vocabulario + 文法チェック<div class="ro-cell">~ga suki / kirai / jōzu / heta / nigate, totemo / amari, ~ga suki desu ka?, donna ~ ga suki desu ka?, ~koto, wakaru / aru, yoku · daitai · sukoshi · amari · zenzen, ~ga arimasu (takusan · sukoshi), jikan / yōji / yakusoku, ~ga arimasu ka?, watashi mo, dōshite ~ka? → ~kara, 〔razón〕 kara, 〔resultado〕, bunpō chekku</div></td><td>🌱 Empezada</td></tr>
-        <tr><td>L10+</td><td>—</td><td>⏳ Cuando traigas los PDFs</td></tr>
+        <tr><td><b>L9</b></td><td>Gustos y habilidad: 〜が すき／きらい／じょうず／へた／にがて, とても／あまり, 〜が すきですか？, どんな〜が すきですか？, 〔verbo〕＋こと, わかる／ある, よく・だいたい・すこし・あまり・ぜんぜん, 〜が あります（たくさん・すこし）, じかん／ようじ／やくそく, 〜が ありますか？, わたしも, どうして〜か？ → 〜から, 〔razón〕から、〔resultado〕 + vocabulario + 文法チェック<div class="ro-cell">~ga suki / kirai / jōzu / heta / nigate, totemo / amari, ~ga suki desu ka?, donna ~ ga suki desu ka?, ~koto, wakaru / aru, yoku · daitai · sukoshi · amari · zenzen, ~ga arimasu (takusan · sukoshi), jikan / yōji / yakusoku, ~ga arimasu ka?, watashi mo, dōshite ~ka? → ~kara, 〔razón〕 kara, 〔resultado〕, bunpō chekku</div></td><td>✅ Completa</td></tr>
+        <tr><td><b>L10</b></td><td>Qué hay y dónde está: います／あります, 〔lugar〕に 〜が います + vocabulario (personas, cosas, lugares y posiciones: うえ・した・まえ・うしろ・みぎ・ひだり・なか・そと・となり・ちかく・あいだ)<div class="ro-cell">imasu / arimasu, 〔lugar〕 ni ~ga imasu (ue · shita · mae · ushiro · migi · hidari · naka · soto · tonari · chikaku · aida)</div></td><td>🌱 Empezada</td></tr>
+        <tr><td>L11+</td><td>—</td><td>⏳ Cuando traigas los PDFs</td></tr>
       </table>
       </div>
       <details class="como-usar">
@@ -2330,6 +2342,23 @@
       <div class="nota">💡 La regla de 7) y 8): con <b>verbo</b> o <b>adjetivo い</b> <i style="color:var(--azul)">(i)</i>, から <i style="color:var(--azul)">(kara)</i> va directo (ありませんから <i style="color:var(--azul)">arimasen kara</i>, たかいですから <i style="color:var(--azul)">takai desu kara</i>); con <b>sustantivo</b> o <b>adjetivo な</b> <i style="color:var(--azul)">(na)</i> se pone です <i style="color:var(--azul)">(desu)</i> antes (10じですから <i style="color:var(--azul)">jū-ji desu kara</i>, きらいですから <i style="color:var(--azul)">kirai desu kara</i>).</div>
       </details>
 
+      <!-- Clase 12/11 (cierre de la L9) -->
+      <details class="clase" id="c-1112-l9" data-fecha="12/11">
+        <summary><span class="c-fecha">Clase 12/11</span> <span class="c-temas">B7 〜から、〜 <i style="color:var(--azul)">(~kara, ~)</i> · cierre de la L9</span></summary>
+      <div class="destacado">
+        <h3>🧪 Ejercicio B7 — 〔razón〕から、〔resultado〕 <i style="color:var(--azul); font-size:0.75em; font-weight:400">〔razón〕 kara, 〔resultado〕</i></h3>
+        <p class="sub">Unir las dos partes con から <i style="color:var(--azul)">(kara)</i>: primero la razón, después el resultado. El resto de la clase ya fue de la <b>Lección 10</b>.</p>
+        <table>
+          <tr><th>Japonés</th><th>Romaji</th><th>Español</th></tr>
+          <tr><td class="jp-cell">1） <span class="obj">えいが<span class="hlp">が</span>　すきです</span><span class="hl">から</span>、まいばん　テレビ<span class="part">を</span>　みます</td><td class="ro-cell">Eiga ga suki desu kara, maiban terebi o mimasu</td><td class="es-cell">Como me gustan las películas, veo tele todas las noches</td></tr>
+          <tr><td class="jp-cell">2） <span class="obj">にほんご（日本語）<span class="hlp">が</span>　わかりません</span><span class="hl">から</span>、テレビ<span class="part">を</span>　みません</td><td class="ro-cell">Nihongo ga wakarimasen kara, terebi o mimasen</td><td class="es-cell">Como no entiendo japonés, no veo tele</td></tr>
+          <tr><td class="jp-cell">3） <span class="obj">つま<span class="part">の</span>　たんじょうびです</span><span class="hl">から</span>、はな<span class="part">を</span>　かいます</td><td class="ro-cell">Tsuma no tanjōbi desu kara, hana o kaimasu</td><td class="es-cell">Como es el cumpleaños de mi esposa, compro flores</td></tr>
+          <tr><td class="jp-cell">4） <span class="obj">おかね<span class="hlp">が</span>　ありません</span><span class="hl">から</span>、カメラ<span class="part">を</span>　かいません</td><td class="ro-cell">Okane ga arimasen kara, kamera o kaimasen</td><td class="es-cell">Como no tengo plata, no compro la cámara</td></tr>
+        </table>
+        <div class="nota">💡 Palabra nueva: <b>まいばん（毎晩）</b> <i style="color:var(--azul)">(maiban)</i> = todas las noches.</div>
+      </div>
+      </details>
+
       <h3 style="color:var(--morado)">🗂️ Vocabulario nuevo (L9)</h3>
       <p class="sub">En el mismo orden en que aparece en el PDF de la clase.</p>
       <div class="vocab">
@@ -2467,7 +2496,217 @@
         <div class="vchip"><b>つかれます（疲れます）</b> <span>tsukaremasu</span> — cansarse</div>
         <div class="vchip"><b>かえります（帰ります）</b> <span>kaerimasu</span> — volver (a casa)</div>
       </div>
+      <p class="sub">➕ Clase 12/11:</p>
+      <div class="vocab">
+        <div class="vchip"><b>まいばん（毎晩）</b> <span>maiban</span> — todas las noches</div>
+      </div>
       <div class="nota">💍 <b>Esposo:</b> <b>ごしゅじん</b> <i style="color:var(--azul)">(goshujin)</i> = el esposo de otra persona, respetuoso · <b>しゅじん／おっと</b> <i style="color:var(--azul)">(shujin / otto)</i> = mi esposo. <b>Esposa:</b> <b>おくさん</b> <i style="color:var(--azul)">(okusan)</i> = la esposa de otra persona, respetuoso · <b>つま／かない</b> <i style="color:var(--azul)">(tsuma / kanai)</i> = mi esposa.</div>
+    </section>
+
+    <!-- LECCIÓN 10 -->
+    <section id="p-l10" class="page" data-vocab-por-clase>
+      <div class="crumb">Lecciones · みんなの日本語 <i>(Minna no Nihongo)</i></div>
+      <h2>Lección 10 — Qué hay y dónde está (あります／います) <i style="color:var(--azul); font-size:0.75em; font-weight:400">arimasu / imasu</i></h2>
+      <p class="sub">Cómo decir que <b>hay</b> algo o alguien en un lugar, y <b>dónde</b> está. La clave: el lugar lleva la partícula <b class="hlp">に</b> <i style="color:var(--azul)">(ni)</i>; います <i style="color:var(--azul)">(imasu)</i> es para personas y animales, y あります <i style="color:var(--azul)">(arimasu)</i> para cosas.</p>
+
+      <!-- Resumen de la lección: el JS lo pone en la pestaña Resumen; las frases modelo (bunkei) salen del libro -->
+      <div class="resumen" data-lec="L10">
+        <div class="r-hola">
+          <h3>🌿 Lo esencial de la L10 — si solo leés esto, alcanza</h3>
+          <p>La L10 es para <b>ubicar</b>: qué hay en un lugar y dónde está cada cosa o persona. Dos verbos hacen todo el trabajo: <b>います</b> <i style="color:var(--azul)">(imasu)</i> para lo que está vivo (personas, animales) y <b>あります</b> <i style="color:var(--azul)">(arimasu)</i> para las cosas. El lugar siempre va con <b class="hlp">に</b> <i style="color:var(--azul)">(ni)</i>. 📍</p>
+        </div>
+        <div class="grid">
+          <div class="card" style="border-top-color:var(--verde)"><div class="kanji">います</div><div class="romaji">imasu</div><div class="es">hay / está 🧍🐕 (personas, animales)</div></div>
+          <div class="card dar"><div class="kanji">あります</div><div class="romaji">arimasu</div><div class="es">hay / está 📦 (cosas)</div></div>
+          <div class="card recibir"><div class="kanji">うえ（上）↔ した（下）</div><div class="romaji">ue ↔ shita</div><div class="es">arriba ↔ abajo</div></div>
+          <div class="card prestar"><div class="kanji">なか（中）↔ そと（外）</div><div class="romaji">naka ↔ soto</div><div class="es">adentro ↔ afuera</div></div>
+        </div>
+        <h4 class="r-tit">📘 Las frases modelo del libro — 文型 <i style="color:var(--azul); font-size:0.8em; font-weight:400">(bunkei)</i></h4>
+        <div class="r-bk" data-match="あります">
+          <span class="r-num">1</span>
+          <div class="r-bk-body">
+            <div class="jp-cell">あそこ<b class="hlp">に</b> コンビニ<b class="hlp">が</b> あります。</div>
+            <div class="ro-cell">Asoko ni konbini ga arimasu.</div>
+            <div class="es-cell">Hay una tienda de conveniencia allí.</div>
+            <div class="r-idea">💡 〔lugar〕に 〔cosa〕が あります <i style="color:var(--azul)">(~ni ~ga arimasu)</i>: en ese lugar <b>hay</b> una cosa</div>
+            <div class="r-clases"></div>
+          </div>
+        </div>
+        <div class="r-bk" data-match="います">
+          <span class="r-num">2</span>
+          <div class="r-bk-body">
+            <div class="jp-cell">ロビー<b class="hlp">に</b> <ruby>佐藤<rt>さとう</rt></ruby>さん<b class="hlp">が</b> います。</div>
+            <div class="ro-cell">Robī ni Satō-san ga imasu.</div>
+            <div class="es-cell">La Srta. Sato está en la recepción.</div>
+            <div class="r-idea">💡 Con personas y animales el verbo es います <i style="color:var(--azul)">(imasu)</i>: 〔lugar〕に 〔persona〕が います <i style="color:var(--azul)">(~ni ~ga imasu)</i></div>
+            <div class="r-clases"></div>
+          </div>
+        </div>
+        <div class="r-bk" data-match="は .*に あります|どこに ありますか">
+          <span class="r-num">3</span>
+          <div class="r-bk-body">
+            <div class="jp-cell"><ruby>東京<rt>とうきょう</rt></ruby>ディズニーランド<b class="hl">は</b> <ruby>千葉県<rt>ちばけん</rt></ruby><b class="hlp">に</b> あります。</div>
+            <div class="ro-cell">Tōkyō Dizunīrando wa Chiba-ken ni arimasu.</div>
+            <div class="es-cell">Disneylandia de Tokio está en la prefectura de Chiba.</div>
+            <div class="r-idea">💡 Para decir <b>dónde está</b> algo que ya conocemos: 〔cosa〕は 〔lugar〕に あります <i style="color:var(--azul)">(~wa ~ni arimasu)</i></div>
+            <div class="r-clases"></div>
+          </div>
+        </div>
+        <div class="r-bk" data-match="は .*に います|どこに いますか">
+          <span class="r-num">4</span>
+          <div class="r-bk-body">
+            <div class="jp-cell"><ruby>家族<rt>かぞく</rt></ruby><b class="hl">は</b> ニューヨーク<b class="hlp">に</b> います。</div>
+            <div class="ro-cell">Kazoku wa Nyūyōku ni imasu.</div>
+            <div class="es-cell">Mi familia está en Nueva York.</div>
+            <div class="r-idea">💡 Lo mismo con personas: 〔persona〕は 〔lugar〕に います <i style="color:var(--azul)">(~wa ~ni imasu)</i></div>
+            <div class="r-clases"></div>
+          </div>
+        </div>
+        <p class="r-fuente">Fuente: libro «Libro 3 JLPT N5» (Ninja Gakuen), 第10課 <i style="color:var(--azul)">(dai jū ka)</i>, pág. 21. Traducción: pág. 17.</p>
+        <h4 class="r-tit">🏋️ Ejercicios del libro — 練習B <i style="color:var(--azul); font-size:0.8em; font-weight:400">(renshū B)</i></h4>
+        <p class="r-nota">✅ = lo hiciste en clase (tocá la fecha para ir). Los demás son buenos para practicar solo.</p>
+        <ol class="r-libro-b">
+          <li data-b="1"><span class="r-b">B1</span> あそこに ポストが あります <i style="color:var(--azul)">(asoko ni posuto ga arimasu)</i> ／ きょうしつに がくせいが います <i style="color:var(--azul)">(kyōshitsu ni gakusei ga imasu)</i></li>
+          <li data-b="2"><span class="r-b">B2</span> ドアの みぎに スイッチが あります <i style="color:var(--azul)">(doa no migi ni suitchi ga arimasu)</i> — 〔cosa〕の 〔posición〕に <i style="color:var(--azul)">(~no ~ni)</i></li>
+          <li data-b="3"><span class="r-b">B3</span> テーブルの うえに なにが ありますか？ <i style="color:var(--azul)">(tēburu no ue ni nani ga arimasu ka?)</i> → かばんが あります <i style="color:var(--azul)">(kaban ga arimasu)</i></li>
+          <li data-b="4"><span class="r-b">B4</span> はさみは どこに ありますか？ <i style="color:var(--azul)">(hasami wa doko ni arimasu ka?)</i> → はこの なかに あります <i style="color:var(--azul)">(hako no naka ni arimasu)</i></li>
+          <li data-b="5"><span class="r-b">B5</span> バスのりばは どこに ありますか？ <i style="color:var(--azul)">(basu noriba wa doko ni arimasu ka?)</i> → トイレの まえに あります <i style="color:var(--azul)">(toire no mae ni arimasu)</i></li>
+        </ol>
+        <p class="r-fuente">Fuente: 練習B <i style="color:var(--azul)">(renshū B)</i>, págs. 24–25.</p>
+        <h4 class="r-tit">🎧 Para cazar en anime</h4>
+        <p class="r-nota">Frases de esta lección que vas a escuchar seguido. En el anime a veces suenan más cortas o más informales, pero ya las vas a reconocer.</p>
+        <ul class="r-anime">
+          <li><b>どこに いますか？</b> <i style="color:var(--azul)">(doko ni imasu ka?)</i> — ¿dónde está? / ¿dónde estás?</li>
+          <li><b>ここに います</b> <i style="color:var(--azul)">(koko ni imasu)</i> — estoy acá</li>
+          <li><b>だれも いません</b> <i style="color:var(--azul)">(dare mo imasen)</i> — no hay nadie</li>
+          <li><b>うしろ！</b> <i style="color:var(--azul)">(ushiro!)</i> — ¡atrás!</li>
+          <li><b>〜の なか</b> <i style="color:var(--azul)">(~no naka)</i> — adentro de ~</li>
+        </ul>
+        <details class="r-todo"><summary>🧭 Todo lo que vimos en la L10 (del índice de gramática)</summary><ul class="r-todo-lista"></ul></details>
+      </div>
+
+      <!-- Clase 12/11 -->
+      <details class="clase" id="c-1112" data-fecha="12/11">
+        <summary><span class="c-fecha">Clase 12/11</span> <span class="c-temas">vocabulario nuevo (37 palabras) · 〔lugar〕に 〜が います <i style="color:var(--azul)">(~ni ~ga imasu)</i></span></summary>
+      <div class="vn-nuevo">
+        <h3>🆕 Vocabulario nuevo — en el orden del PDF <i style="color:var(--azul); font-size:0.75em; font-weight:400">atarashii kotoba</i></h3>
+        <p class="sub">Las 37 palabras de las diapositivas “Nueva Vocabulario”, todas juntas y <b>en el mismo orden del PDF</b> (un grupo por diapositiva). También están en la pestaña 🗂️ Vocab de esta lección y en 🗂️ Vocabulario (general).</p>
+        <p class="vn-grupo"><span class="vn-n">1</span> Personas</p>
+        <div class="ilustra vn-fila">
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/otokonohito.png" alt="Familia: está señalado el hombre"><figcaption><b>おとこのひと（男の人）</b><br><i style="color:var(--azul)">otoko no hito</i><br>hombre</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/onnanohito.png" alt="Familia: está señalada la mujer"><figcaption><b>おんなのひと（女の人）</b><br><i style="color:var(--azul)">onna no hito</i><br>mujer</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/otokonoko.png" alt="Familia: está señalado el niño"><figcaption><b>おとこのこ（男の子）</b><br><i style="color:var(--azul)">otoko no ko</i><br>niño (varón)</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/onnanoko.png" alt="Familia: está señalada la niña"><figcaption><b>おんなのこ（女の子）</b><br><i style="color:var(--azul)">onna no ko</i><br>niña</figcaption></figure>
+        </div>
+        <p class="vn-grupo"><span class="vn-n">2</span> Animales y cosas</p>
+        <div class="ilustra vn-fila">
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/inu.png" alt="Perro sentado"><figcaption><b>いぬ（犬）</b><br><i style="color:var(--azul)">inu</i><br>perro</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/neko.png" alt="Gato gris"><figcaption><b>ねこ（猫）</b><br><i style="color:var(--azul)">neko</i><br>gato</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/ki.png" alt="Árbol"><figcaption><b>き（木）</b><br><i style="color:var(--azul)">ki</i><br>árbol</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/hako.png" alt="Caja blanca"><figcaption><b>はこ（箱）</b><br><i style="color:var(--azul)">hako</i><br>caja</figcaption></figure>
+        </div>
+        <p class="vn-grupo"><span class="vn-n">3</span> Cosas de la casa y de la calle</p>
+        <div class="ilustra vn-fila">
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/denchi.png" alt="Tres pilas"><figcaption><b>でんち（電池）</b><br><i style="color:var(--azul)">denchi</i><br>pila / batería</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/suitchi.png" alt="Interruptor de pared"><figcaption><b>スイッチ</b><br><i style="color:var(--azul)">suitchi</i><br>interruptor (tecla de la luz)</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/reizouko.png" alt="Heladera"><figcaption><b>れいぞうこ（冷蔵庫）</b><br><i style="color:var(--azul)">reizōko</i><br>heladera</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/posuto.png" alt="Buzón rojo"><figcaption><b>ポスト</b><br><i style="color:var(--azul)">posuto</i><br>buzón</figcaption></figure>
+        </div>
+        <p class="vn-grupo"><span class="vn-n">4</span> Muebles</p>
+        <div class="ilustra vn-fila">
+          <figure data-vocab="テーブル|つくえ"><img loading="lazy" decoding="async" src="clase_japones_img_1112/teeburu.png" alt="Mesa de madera"><figcaption><b>テーブル</b> <i style="color:var(--azul)">tēburu</i> — mesa<br><b>つくえ</b> <i style="color:var(--azul)">tsukue</i> — escritorio</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/beddo.png" alt="Cama"><figcaption><b>ベッド</b><br><i style="color:var(--azul)">beddo</i><br>cama</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/tana.png" alt="Estante de madera"><figcaption><b>たな</b><br><i style="color:var(--azul)">tana</i><br>estante</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/doa.png" alt="Puerta entreabierta"><figcaption><b>ドア</b><br><i style="color:var(--azul)">doa</i><br>puerta</figcaption></figure>
+        </div>
+        <p class="vn-grupo"><span class="vn-n">5</span> Lugares</p>
+        <div class="ilustra vn-fila">
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/mado.png" alt="Ventana"><figcaption><b>まど（窓）</b><br><i style="color:var(--azul)">mado</i><br>ventana</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/biru.png" alt="Edificio alto"><figcaption><b>ビル</b><br><i style="color:var(--azul)">biru</i><br>edificio</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/kouen.png" alt="Parque con un banco y una bicicleta"><figcaption><b>こうえん（公園）</b><br><i style="color:var(--azul)">kōen</i><br>parque</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/kissaten.png" alt="Cafetería"><figcaption><b>きっさてん（喫茶店）</b><br><i style="color:var(--azul)">kissaten</i><br>cafetería</figcaption></figure>
+        </div>
+        <p class="vn-grupo"><span class="vn-n">6</span> Más lugares</p>
+        <div class="ilustra vn-fila">
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/honya.png" alt="Librería"><figcaption><b>ほんや（本屋）</b><br><i style="color:var(--azul)">hon'ya</i><br>librería</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/basunoriba.png" alt="Parada con un colectivo"><figcaption><b>バスのりば（バス乗り場）</b><br><i style="color:var(--azul)">basu noriba</i><br>parada de colectivos (de autobús)</figcaption></figure>
+        </div>
+        <p class="vn-grupo"><span class="vn-n">7</span> Posiciones: arriba・abajo・adelante・atrás</p>
+        <div class="ilustra vn-fila">
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/ue.png" alt="Flores encima de la mesa"><figcaption><b>うえ（上）</b><br><i style="color:var(--azul)">ue</i><br>arriba / encima</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/shita.png" alt="Pelota debajo de la mesa"><figcaption><b>した（下）</b><br><i style="color:var(--azul)">shita</i><br>abajo / debajo</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/mae.png" alt="Perro delante de la cucha"><figcaption><b>まえ（前）</b><br><i style="color:var(--azul)">mae</i><br>adelante / frente</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/ushiro.png" alt="Perro detrás de la cucha"><figcaption><b>うしろ（後ろ）</b><br><i style="color:var(--azul)">ushiro</i><br>atrás / detrás</figcaption></figure>
+        </div>
+        <p class="vn-grupo"><span class="vn-n">8</span> Posiciones: derecha・izquierda・adentro・afuera</p>
+        <div class="ilustra vn-fila">
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/migi.png" alt="Manos: está señalada la derecha"><figcaption><b>みぎ（右）</b><br><i style="color:var(--azul)">migi</i><br>derecha</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/hidari.png" alt="Manos: está señalada la izquierda"><figcaption><b>ひだり（左）</b><br><i style="color:var(--azul)">hidari</i><br>izquierda</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/naka.png" alt="Gato adentro de la caja"><figcaption><b>なか（中）</b><br><i style="color:var(--azul)">naka</i><br>adentro / dentro</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/soto.png" alt="Gato afuera de la caja"><figcaption><b>そと（外）</b><br><i style="color:var(--azul)">soto</i><br>afuera / fuera</figcaption></figure>
+        </div>
+        <p class="vn-grupo"><span class="vn-n">9</span> Posiciones: al lado・cerca・entre</p>
+        <div class="ilustra vn-fila">
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/tonari.png" alt="Negocios uno al lado del otro"><figcaption><b>となり（隣）</b><br><i style="color:var(--azul)">tonari</i><br>al lado (pegado)</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/chikaku.png" alt="Flecha entre dos negocios cercanos"><figcaption><b>ちかく（近く）</b><br><i style="color:var(--azul)">chikaku</i><br>cerca</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/aida.png" alt="Negocio señalado entre otros dos"><figcaption><b>あいだ（間）</b><br><i style="color:var(--azul)">aida</i><br>entre (en el medio)</figcaption></figure>
+        </div>
+        <p class="vn-grupo"><span class="vn-n">10</span> Verbos y una palabra más</p>
+        <div class="ilustra vn-fila">
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/imasu.png" alt="Casa con una familia y un perro adentro"><figcaption><b>います</b><br><i style="color:var(--azul)">imasu</i><br>estar / haber (personas y animales)</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/arimasu.png" alt="Casa con muebles adentro"><figcaption><b>あります</b><br><i style="color:var(--azul)">arimasu</i><br>estar / haber (cosas)</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="clase_japones_img_1112/iroiro.png" alt="Varios platos de comida distintos"><figcaption><b>いろいろ（色々）（な）</b><br><i style="color:var(--azul)">iroiro (na)</i><br>varios / distintos</figcaption></figure>
+        </div>
+        <div class="nota">🔎 <b>Para confirmar con la sensei</b> (lo corregí acá):<br>
+          · El PDF escribe el romaji <b>reezooko</b>; en la guía va <b>reizōko</b> para れいぞうこ <i style="color:var(--azul)">(reizōko)</i>, como el resto del romaji.<br>
+          · El PDF trae <b>ベット</b> <i style="color:var(--azul)">(betto)</i> y <b>ベッド</b> <i style="color:var(--azul)">(beddo)</i>: la forma correcta es ベッド <i style="color:var(--azul)">(beddo)</i>.<br>
+          · La misma imagen trae テーブル <i style="color:var(--azul)">(tēburu)</i> y つくえ <i style="color:var(--azul)">(tsukue)</i>: las puse como “mesa” y “escritorio”.<br>
+          · El PDF pone solo el kanji 後 <i style="color:var(--azul)">(ushiro)</i>; la palabra se escribe 後ろ <i style="color:var(--azul)">(ushiro)</i>.<br>
+          · バス乗り場 <i style="color:var(--azul)">(basu noriba)</i>: el PDF solo da la lectura のりば <i style="color:var(--azul)">(noriba)</i> (乗り場 = lugar para subir).</div>
+        <div class="nota">💡 となり <i style="color:var(--azul)">(tonari)</i> es “justo al lado” (pegado); ちかく <i style="color:var(--azul)">(chikaku)</i> es “cerca” (por la zona). Para decir “al lado <b>de</b> ~” se usa の <i style="color:var(--azul)">(no)</i>: 〔cosa〕の となり <i style="color:var(--azul)">(~no tonari)</i>, 〔cosa〕の うえ <i style="color:var(--azul)">(~no ue)</i>.</div>
+      </div>
+
+      <h3 style="color:var(--morado)">📏 La regla — 〔lugar〕に 〜が います <i style="color:var(--azul); font-size:0.75em; font-weight:400">~ni ~ga imasu</i></h3>
+      <div class="formula morado">
+        <span class="obj">〔lugar〕</span><span class="part">に</span>　<span class="p1">〔persona・animal〕</span><span class="hlp">が</span>　います
+        <small><i style="color:var(--azul)">〔lugar〕 ni 〔persona・animal〕 ga imasu</i> — “en 〔lugar〕 hay / está 〔alguien〕”</small>
+      </div>
+      <div class="nota">💡 <b>います</b> <i style="color:var(--azul)">(imasu)</i> se usa con lo que está vivo y se mueve (personas, animales); <b>あります</b> <i style="color:var(--azul)">(arimasu)</i>, con cosas. Así leí los dos dibujos de la diapositiva: una casa con la familia adentro (います <i style="color:var(--azul)">(imasu)</i>) y una casa con muebles (あります <i style="color:var(--azul)">(arimasu)</i>). El lugar lleva <span class="part">に</span> <i style="color:var(--azul)">(ni)</i> y lo que hay lleva <span class="hlp">が</span> <i style="color:var(--azul)">(ga)</i>.</div>
+      <div class="ilustra">
+          <figure data-sin-vocab><img loading="lazy" decoding="async" src="clase_japones_img_1112/kouen_inu.png" alt="Un perro en el parque"><figcaption>こうえん<span class="part">に</span>　いぬ<span class="hlp">が</span>　います<br><i style="color:var(--azul)">kōen ni inu ga imasu</i></figcaption></figure>
+          <figure data-sin-vocab><img loading="lazy" decoding="async" src="clase_japones_img_1112/kurasu_gakusei.png" alt="Dos estudiantes frente al pizarrón"><figcaption>クラス<span class="part">に</span>　がくせい<span class="hlp">が</span>　います<br><i style="color:var(--azul)">kurasu ni gakusei ga imasu</i></figcaption></figure>
+          <figure data-sin-vocab><img loading="lazy" decoding="async" src="clase_japones_img_1112/kurasu_sensei.png" alt="Un profesor señalando el pizarrón"><figcaption>クラス<span class="part">に</span>　せんせい<span class="hlp">が</span>　います<br><i style="color:var(--azul)">kurasu ni sensei ga imasu</i></figcaption></figure>
+      </div>
+      <table>
+          <tr><th>Japonés</th><th>Romaji</th><th>Español</th></tr>
+          <tr><td class="jp-cell">こうえん<span class="part">に</span>　いぬ<span class="hlp">が</span>　います</td><td class="ro-cell">Kōen ni inu ga imasu</td><td class="es-cell">En el parque hay un perro</td></tr>
+          <tr><td class="jp-cell">クラス<span class="part">に</span>　がくせい<span class="hlp">が</span>　います</td><td class="ro-cell">Kurasu ni gakusei ga imasu</td><td class="es-cell">En la clase hay estudiantes</td></tr>
+          <tr><td class="jp-cell">クラス<span class="part">に</span>　せんせい<span class="hlp">が</span>　います</td><td class="ro-cell">Kurasu ni sensei ga imasu</td><td class="es-cell">En la clase está el profesor</td></tr>
+      </table>
+
+      <div class="destacado">
+        <h3>🧪 Práctica — ¿quién está dónde? <i style="color:var(--azul); font-size:0.75em; font-weight:400">~ni ~ga imasu</i></h3>
+        <p class="sub">Seis escenas: mirá el dibujo y decí qué lugar es y quién está ahí.</p>
+        <div class="ilustra">
+          <figure data-sin-vocab><img loading="lazy" decoding="async" src="clase_japones_img_1112/ie_okaasan.png" alt="Una mamá lavando los platos dentro de una casa"><figcaption>① en la casa</figcaption></figure>
+          <figure data-sin-vocab><img loading="lazy" decoding="async" src="clase_japones_img_1112/niwa_inu.png" alt="Un perro en el jardín de una casa"><figcaption>② en el jardín</figcaption></figure>
+          <figure data-sin-vocab><img loading="lazy" decoding="async" src="clase_japones_img_1112/kouen_onnanoko.png" alt="Una niña en el parque"><figcaption>③ en el parque</figcaption></figure>
+          <figure data-sin-vocab><img loading="lazy" decoding="async" src="clase_japones_img_1112/kouen_otokonoko.png" alt="Un niño en el parque"><figcaption>④ en el parque</figcaption></figure>
+          <figure data-sin-vocab><img loading="lazy" decoding="async" src="clase_japones_img_1112/kouen_onnanohito.png" alt="Una mujer caminando en el parque"><figcaption>⑤ en el parque</figcaption></figure>
+          <figure data-sin-vocab><img loading="lazy" decoding="async" src="clase_japones_img_1112/kouen_otokonohito.png" alt="Un hombre caminando en el parque"><figcaption>⑥ en el parque</figcaption></figure>
+        </div>
+        <table>
+          <tr><th>Japonés</th><th>Romaji</th><th>Español</th></tr>
+          <tr><td class="jp-cell">① いえ<span class="part">に</span>　おかあさん<span class="hlp">が</span>　います</td><td class="ro-cell">Ie ni okāsan ga imasu</td><td class="es-cell">En la casa está la mamá</td></tr>
+          <tr><td class="jp-cell">② にわ<span class="part">に</span>　いぬ<span class="hlp">が</span>　います</td><td class="ro-cell">Niwa ni inu ga imasu</td><td class="es-cell">En el jardín hay un perro</td></tr>
+          <tr><td class="jp-cell">③ こうえん<span class="part">に</span>　おんなのこ<span class="hlp">が</span>　います</td><td class="ro-cell">Kōen ni onna no ko ga imasu</td><td class="es-cell">En el parque hay una niña</td></tr>
+          <tr><td class="jp-cell">④ こうえん<span class="part">に</span>　おとこのこ<span class="hlp">が</span>　います</td><td class="ro-cell">Kōen ni otoko no ko ga imasu</td><td class="es-cell">En el parque hay un niño</td></tr>
+          <tr><td class="jp-cell">⑤ こうえん<span class="part">に</span>　おんなのひと<span class="hlp">が</span>　います</td><td class="ro-cell">Kōen ni onna no hito ga imasu</td><td class="es-cell">En el parque hay una mujer</td></tr>
+          <tr><td class="jp-cell">⑥ こうえん<span class="part">に</span>　おとこのひと<span class="hlp">が</span>　います</td><td class="ro-cell">Kōen ni otoko no hito ga imasu</td><td class="es-cell">En el parque hay un hombre</td></tr>
+        </table>
+        <div class="nota">💡 Palabra nueva de las oraciones: <b>にわ（庭）</b> <i style="color:var(--azul)">(niwa)</i> = jardín.</div>
+      </div>
+      </details>
     </section>
 
     <!-- MUNDIAL -->
@@ -2720,6 +2959,7 @@
           <button type="button" class="cat-chip" data-v="L7">L7</button>
           <button type="button" class="cat-chip" data-v="L8">L8</button>
           <button type="button" class="cat-chip" data-v="L9">L9</button>
+          <button type="button" class="cat-chip" data-v="L10">L10</button>
           <button type="button" class="cat-chip" data-v="práctica">🏫 Práctica</button>
           <button type="button" class="cat-chip" data-v="⚽">⚽ Mundial</button>
         </div>
@@ -2734,7 +2974,9 @@
           <button type="button" class="cat-chip" data-v="verbo">🏃 Verbos</button>
           <button type="button" class="cat-chip" data-v="objeto">📦 Objetos</button>
           <button type="button" class="cat-chip" data-v="estudio">📖 Estudio</button>
+          <button type="button" class="cat-chip" data-v="animal">🐾 Animales</button>
           <button type="button" class="cat-chip" data-v="lugar">📍 Lugares</button>
+          <button type="button" class="cat-chip" data-v="posicion">🧭 Posiciones</button>
           <button type="button" class="cat-chip" data-v="evento">🎉 Eventos</button>
           <button type="button" class="cat-chip" data-v="mundial">⚽ Mundial</button>
           <button type="button" class="cat-chip" data-v="expresion">💬 Expresiones</button>
@@ -2862,7 +3104,9 @@
         <tr data-clase="c-0810"><td class="jp-cell">〔persona〕は 〔tiempo〕 じかん／ようじ／やくそくが ありますか？<div class="ro-cell">~wa ~ jikan / yōji / yakusoku ga arimasu ka?</div></td><td class="es-cell">¿tenés tiempo / algo que hacer / un compromiso (hoy, mañana…)?</td><td><span class="lz">L9</span></td></tr>
         <tr data-clase="c-0810"><td class="jp-cell">わたしも 〜／わたしは 〜<div class="ro-cell">watashi mo ~ / watashi wa ~</div></td><td class="es-cell">yo también ~ / yo, en cambio, ~</td><td><span class="lz">L9</span></td></tr>
         <tr data-clase="c-1510 c-1105"><td class="jp-cell">どうして 〜か？ → 〔razón〕から<div class="ro-cell">dōshite ~ka? → 〔razón〕 kara</div></td><td class="es-cell">¿por qué ~? → porque ~</td><td><span class="lz">L9</span></td></tr>
-        <tr data-clase="c-1022 c-1029 c-1105"><td class="jp-cell">〔razón〕から、〔resultado〕<div class="ro-cell">〔razón〕 kara, 〔resultado〕</div></td><td class="es-cell">como ~, (entonces) ~ — la razón va primero (じかんが ありませんから、タクシーで いきます <i style="color:var(--azul)">jikan ga arimasen kara, takushī de ikimasu</i>)</td><td><span class="lz">L9</span></td></tr>
+        <tr data-clase="c-1022 c-1029 c-1105 c-1112-l9"><td class="jp-cell">〔razón〕から、〔resultado〕<div class="ro-cell">〔razón〕 kara, 〔resultado〕</div></td><td class="es-cell">como ~, (entonces) ~ — la razón va primero (じかんが ありませんから、タクシーで いきます <i style="color:var(--azul)">jikan ga arimasen kara, takushī de ikimasu</i>)</td><td><span class="lz">L9</span></td></tr>
+        <tr data-clase="c-1112"><td class="jp-cell">います ／ あります<div class="ro-cell">imasu / arimasu</div></td><td class="es-cell">hay / está: います <i style="color:var(--azul)">(imasu)</i> con personas y animales, あります <i style="color:var(--azul)">(arimasu)</i> con cosas</td><td><span class="lz">L10</span></td></tr>
+        <tr data-clase="c-1112"><td class="jp-cell">〔lugar〕に 〔persona・animal〕が います<div class="ro-cell">〔lugar〕 ni 〔persona・animal〕 ga imasu</div></td><td class="es-cell">en 〔lugar〕 hay / está 〔alguien〕 (こうえんに いぬが います <i style="color:var(--azul)">kōen ni inu ga imasu</i>)</td><td><span class="lz">L10</span></td></tr>
       </table>
       <div class="nota">📌 Las palabras de pregunta del tema: <b>なに/何</b> <i style="color:var(--azul)">(nani)</i> (qué) y <b>だれ</b> <i style="color:var(--azul)">(dare)</i> (quién) → だれに <i style="color:var(--azul)">(dare ni)</i> = a quién / de quién.</div>
     </section>
@@ -3057,11 +3301,11 @@
     Object.entries(e.esro || {}).forEach(([jp, ro]) => { h = h.split(esc(jp)).join(`${esc(jp)} ${ROI(ro)}`); });
     return h;
   }
-  const CATS = { persona: '👤 Persona', verbo: '🏃 Verbo', objeto: '📦 Objeto', estudio: '📖 Estudio', lugar: '📍 Lugar', evento: '🎉 Evento',
+  const CATS = { persona: '👤 Persona', animal: '🐾 Animal', verbo: '🏃 Verbo', objeto: '📦 Objeto', estudio: '📖 Estudio', lugar: '📍 Lugar', posicion: '🧭 Posición', evento: '🎉 Evento',
     mundial: '⚽ Mundial', expresion: '💬 Expresión', adjna: `🎨 Adj な ${ROI('na')}`, adji: `🎨 Adj い ${ROI('i')}` };
-  const CATS_PL = { persona: '👤 Personas', verbo: '🏃 Verbos', objeto: '📦 Objetos', estudio: '📖 Estudio', lugar: '📍 Lugares', evento: '🎉 Eventos',
+  const CATS_PL = { persona: '👤 Personas', animal: '🐾 Animales', verbo: '🏃 Verbos', objeto: '📦 Objetos', estudio: '📖 Estudio', lugar: '📍 Lugares', posicion: '🧭 Posiciones', evento: '🎉 Eventos',
     mundial: '⚽ Mundial', expresion: '💬 Expresiones', adjna: `🎨 Adjetivos な ${ROI('na')}`, adji: `🎨 Adjetivos い ${ROI('i')}` };
-  const LECS = { L7: '📗 Lección 7', L8: '📘 Lección 8', L9: '📙 Lección 9', 'práctica': '🏫 Práctica en clase', '⚽': '⚽ Mundial' };
+  const LECS = { L7: '📗 Lección 7', L8: '📘 Lección 8', L9: '📙 Lección 9', L10: '📕 Lección 10', 'práctica': '🏫 Práctica en clase', '⚽': '⚽ Mundial' };
   const paresDe = e => e.par ? [].concat(e.par) : [];
   function opuesto(e, jp){   // la palabra que se muestra como jp; si hay varias, la de la misma lección
     const cs = V.filter(o => jpDe(o) === jp);
@@ -3120,18 +3364,32 @@
     else { conImg.forEach(e => c.appendChild(botonImagen(e))); c.appendChild(t); }
     return c;
   }
+  // data-vocab-por-clase en la <section> (L10 en adelante): un bloque por clase ("➕ Clase DD/MM"), en el orden del PDF
   function vocabDesdeLista(page, panel){
     const lec = lecDe(page);
     const lista = V.filter(e => e.lec === lec);
+    const porClase = 'vocabPorClase' in page.dataset;
     const h = document.createElement('h3');
-    h.style.color = 'var(--morado)'; h.textContent = `🗂️ Vocabulario de la ${lec}`;
+    h.style.color = 'var(--morado)'; h.textContent = porClase ? `🗂️ Vocabulario nuevo de la ${lec}` : `🗂️ Vocabulario de la ${lec}`;
     const nota = document.createElement('p');
     nota.className = 'vocab-gen-nota';
-    nota.textContent = `${lista.length} palabras, tomadas de la lista 🗂️ Vocabulario (las de la ${lec}). Los opuestos van juntos (↔).`;
-    const box = document.createElement('div');
-    box.className = 'vocab';
-    itemsVocab(lista).forEach(it => box.appendChild(chipDe(it)));
-    panel.append(h, nota, box);
+    nota.textContent = porClase
+      ? `${lista.length} palabras, clase por clase y en el mismo orden del PDF. Los opuestos van juntos (↔). Tocá una imagen para verla en su clase.`
+      : `${lista.length} palabras, tomadas de la lista 🗂️ Vocabulario (las de la ${lec}). Los opuestos van juntos (↔).`;
+    panel.append(h, nota);
+    const grupos = porClase ? [...new Set(lista.map(e => e.clase))].map(id => [id, lista.filter(e => e.clase === id)]) : [[null, lista]];
+    grupos.forEach(([id, ws]) => {
+      if (porClase) {
+        const d = id && document.getElementById(id);
+        const p = document.createElement('p');
+        p.className = 'sub'; p.textContent = d ? `➕ Clase ${d.dataset.fecha}:` : '➕ Otras:';
+        panel.appendChild(p);
+      }
+      const box = document.createElement('div');
+      box.className = 'vocab';
+      itemsVocab(ws).forEach(it => box.appendChild(chipDe(it)));
+      panel.appendChild(box);
+    });
   }
 
   // ===== Vocab con imagen: el epígrafe de una figura de las lecciones empieza con la palabra =====
